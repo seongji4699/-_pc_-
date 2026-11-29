@@ -81,10 +81,66 @@ header {
 
 .scroll {
     position: absolute;
-    left: 50%;
+    left: 48%;
     bottom: 40px;
     width: 48px;
     animation: bounce 0.8s ease-in-out infinite alternate;
+}
+
+.fade-up {
+    opacity: 0;
+    animation: fadeUp 1s ease-out forwards;
+}
+
+/*2섹션*/
+.parade {
+    position: relative;
+    height: 1300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background:
+        linear-gradient(to bottom,
+            #0B0E14 0%,
+            rgba(11, 14, 20, 0.4) 30%,
+            rgba(11, 14, 20, 0.4) 70%,
+            #0B0E14 100%),
+        url(../img/section2-background.png) center / cover no-repeat;
+    overflow: hidden;
+}
+
+.parade-text {
+    position: relative;
+    z-index: 1;
+}
+
+.parade-text .text {
+    margin-bottom: 64px;
+}
+
+.parade-img {
+    position: absolute;
+    /*질문: 정중앙이 아닌데 left랑 transform도 해봤는데 정중앙이 아니에야*/
+    bottom: 0;
+    width: 2000px;
+    z-index: 2;
+    transform: scale(0);
+    transform-origin: center;
+    transition: transform 3s ease-in;
+}
+
+/* 버튼을 누르면 (체크되면) → 원래 크기 */
+#parade:checked~.parade-img {
+    transform: scale(1);
+}
+
+/* 이미지가 나오면 버튼은 사라짐 */
+#parade:checked~.parade-text .btn {
+    opacity: 0;
+    pointer-events: none;
+    /* 안 보이는 버튼이 눌리지 않게 */
 }
 
 @keyframes fadeUp {
@@ -100,10 +156,7 @@ header {
     }
 }
 
-.fade-up {
-    opacity: 0;
-    animation: fadeUp 1s ease-out forwards;
-}
+
 
 /* 위아래로 통통 */
 @keyframes bounce {

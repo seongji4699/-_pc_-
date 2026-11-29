@@ -4,3 +4,26 @@ body {
     background: #0B0E14;
     color: #EBD8AF;
 }
+
+html {
+    scroll-behavior: smooth;
+    /* 툭 넘어가지 않고 부드럽게 스크롤 */
+}
+
+.title {
+    font-size: 160px;
+    line-height: 1;
+}
+
+.sub-title {
+    margin-top: 24px;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.text {
+    margin-top: 16px;
+    font-family: 'IBM Plex Sans KR', sans-serif;
+    font-size: 20px;
+    line-height: 1.6;
+}

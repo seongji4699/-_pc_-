@@ -18,6 +18,7 @@
 </head>
 
 <body>
+    <!--banner-->
     <header id="top"> <!-- id=top은 위치 정보 -->
         <h1 class="logo">
             <a href="#top"> <!--누르면 top으로 이동 -->
@@ -31,8 +32,9 @@
             <a href="https://www.koreafilm.or.kr/movie/PM_010468?utm">ABOUT</a>
         </nav>
     </header>
+    <!--intro -->
     <main>
-        <section class="intro">
+        <section class="intro"> <!--띄어쓰기로 여러 이름 저장-->
             <p class="intro-jp fade-up">パプリカ</p>
             <h2 class="intro-title fade-up">
                 <img src="img/logo.svg" alt="Paprika">
@@ -44,9 +46,28 @@
                 <p>익숙한 풍경 속에서, 또 다른 세계가 시작된다.</p>
             </div>
 
-            <a href="#parade" class="scroll">
+            <div class="scroll">
                 <img src="icon/scroll.svg" alt="아래로">
-            </a>
+            </div>
+        </section>
+        <!--section2-->
+        <section class="parade">
+            <input type="checkbox" id="parade" class="hidden">
+            <!--input 사용자입력/ type= 'checkbox' 체크박스 생성/ id='parade toggle'체크박스 고유이름/ class='hidden' 체크박스 숨기기-->
+            <div class="parade-text">
+                <h2 class="title">The Parade<br>Awakens</h2>
+                <h3 class="subtitle">꿈이 현실을 침범하기 시작했다.</h3>
+                <p class="text">
+                    꿈을 들여다보는 장치 'DC MINI'.<br>
+                    누군가의 손에 들어간 장치는 서로 다른 꿈을 뒤섞고, 익숙한 현실마저 흔들기 시작한다.
+                </p>
+                <label for="parade" class="btn">
+                    <!--for이랑 input의 id를 같은 이름아면 서로 연결-->
+                    Enter the Parade
+                    <img src="icon/enter.svg">
+                </label><!--label은 input과 연결할 수 있는 태그-->
+            </div>
+            <img class="parade-img" src="img/parade.png" alt="퍼레이드">
         </section>
     </main>
 </body>
