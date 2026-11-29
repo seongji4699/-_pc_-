@@ -24,9 +24,9 @@ header {
     gap: 50px;
 }
 
-.gnb a {
+.a {
     font-size: 14px;
-    font-weight: 700;
+    font-weight: 400;
     color: #EBD8AF;
 }
 
@@ -37,20 +37,20 @@ header {
 .intro {
     position: relative;
     height: 1020px;
-    padding: 220px 100px 0;
+    padding: 220px 110px 0;
     background: linear-gradient(rgba(11, 14, 20, 0.5), rgba(11, 14, 20, 0.5)), url(../img/intro-background.jpg) center / cover no-repeat;
 }
 
 .intro-jp {
     position: absolute;
-    top: 200px;
+    top: 120px;
     right: 90px;
-    font-size: 72px;
+    font-size: 96px;
     font-weight: 700;
 }
 
 .intro-title img {
-    width: 1720px;
+    width: 1700px;
     max-width: 100%;
     height: auto;
 }
@@ -60,23 +60,7 @@ header {
     right: 120px;
     bottom: 0;
     z-index: 1;
-    width: 560px;
-}
-
-.intro-text {
-    margin-top: 40px;
-}
-
-.intro-text h3 {
-    font-family: 'IBM Plex Sans KR', sans-serif;
-    font-size: 40px;
-    font-weight: 700;
-}
-
-.intro-text p {
-    margin-top: 12px;
-    font-family: 'IBM Plex Sans KR', sans-serif;
-    font-size: 20px;
+    width: 655px;
 }
 
 .scroll {
@@ -92,10 +76,10 @@ header {
     animation: fadeUp 1s ease-out forwards;
 }
 
-/*2섹션*/
+/*section2*/
 .parade {
     position: relative;
-    height: 1300px;
+    height: 1400px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -105,7 +89,7 @@ header {
         linear-gradient(to bottom,
             #0B0E14 0%,
             rgba(11, 14, 20, 0.4) 30%,
-            rgba(11, 14, 20, 0.4) 70%,
+            rgba(11, 14, 20, 0.7) 100%,
             #0B0E14 100%),
         url(../img/section2-background.png) center / cover no-repeat;
     overflow: hidden;
@@ -117,7 +101,28 @@ header {
 }
 
 .parade-text .text {
-    margin-bottom: 64px;
+    margin-bottom: 100px;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    width: 380px;
+    height: 100px;
+    gap: 10px;
+    padding: 20px 28px;
+    margin: 0 auto;
+    background: #FBC02D;
+    color: #0B0E14;
+    font-size: 32px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: #EBD8AF;
+    transform: translateY(-5px);
 }
 
 .parade-img {
@@ -131,7 +136,6 @@ header {
     transition: transform 3s ease-in;
 }
 
-/* 버튼을 누르면 (체크되면) → 원래 크기 */
 #parade:checked~.parade-img {
     transform: scale(1);
 }
@@ -141,6 +145,95 @@ header {
     opacity: 0;
     pointer-events: none;
     /* 안 보이는 버튼이 눌리지 않게 */
+}
+
+/*section3*/
+.character {
+    padding: 105px 110px;
+    height: 1020px;
+}
+
+.character-text {
+    margin-bottom: 64px;
+    text-align: center;
+}
+
+.card-list {
+    display: flex;
+    gap: 24px;
+}
+
+.card {
+    display: block;
+    flex: 1;
+    height: 490px;
+    cursor: pointer;
+    perspective: 1500px;
+    /* 원근감,입체적으로 보이게 하는 설정 */
+}
+
+.card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    /* 3d 공간에서 돌아가게 */
+    transition: transform 0.7s ease;
+
+}
+
+.card input:checked+.card-inner {
+    transform: rotateY(180deg);
+    /* 체크되면 y축 기준으로 180도 회전 */
+}
+
+.card-front,
+.card-back {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 490px;
+    padding: 16px;
+    border-radius: 8px;
+    color: #0B0E14;
+    backface-visibility: hidden;
+    /* [수업 외] */
+}
+
+.card-front {
+    background: #FBC02D;
+}
+
+.card-back {
+    background: #E64A19;
+    transform: rotateY(180deg);
+    /*처음부터 뒤집어 두기 위해 필요 */
+}
+
+.card .num {
+    font-size: 15px;
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 14px 0 15px;
+}
+
+.card strong {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 24px;
+    font-family: 'IBM Plex Sans KR', sans-serif;
+}
+
+.card p {
+    font-size: 16px;
+    line-height: 1.5;
+    font-family: 'IBM Plex Sans KR', sans-serif;
 }
 
 @keyframes fadeUp {
