@@ -393,10 +393,8 @@ header {
 .ending {
     position: relative;
     /* 나비 위치의 기준 */
-    padding: 1920px 100px 160px;
+    padding: 1920px 120px 180px;
     text-align: center;
-    background: url(../img/ending-background.jpg) center / cover no-repeat;
-    overflow: hidden;
 }
 
 .ending .title {
@@ -405,9 +403,14 @@ header {
 
 .btn-group {
     display: flex;
-    justify-content: center;
-    gap: 40px;
-    margin-top: 64px;
+    justify-content: space-between;
+    margin-top: 40px;
+    gap: 500px;
+}
+
+.btn-group .btn {
+    width: 700px;
+    justify-content: space-between;
 }
 
 .butterfly {
@@ -416,9 +419,14 @@ header {
     animation: fly 8s ease-in-out infinite;
 }
 
+.butterfly-1 {
+    top: 350px;
+    left: 330px;
+}
+
 .butterfly-2 {
-    top: 500px;
-    right: 220px;
+    top: 1540px;
+    right: 290px;
     animation-delay: -4s;
     /* 다른 지점에서 출발해서 엇갈려 보이게 */
 }
