@@ -236,6 +236,195 @@ header {
     font-family: 'IBM Plex Sans KR', sans-serif;
 }
 
+/*section4*/
+.dreams {
+    position: relative;
+    padding: 0;
+}
+
+.dreams-text {
+    text-align: center;
+    padding: 100px 0 20px 0;
+}
+
+.dreams-text .title {
+    font-size: 130px;
+}
+
+.room {
+    position: relative;
+    width: 100%
+}
+
+.room-img {
+    width: 100%;
+    height: auto;
+}
+
+/* 투명 클릭 박스 */
+.hotspot {
+    position: absolute;
+    border-radius: 12px;
+    cursor: pointer;
+    /* [수업 외] 마우스를 올리면 손가락 모양 */
+    transition: background 0.3s ease;
+    /* 위치 잡을 때만 주석 풀기 : 빨간 상자로 보임 */
+    /* background: rgba(255, 0, 0, 0.3); */
+}
+
+.hotspot-1 {
+    top: 20%;
+    left: 50%;
+    width: 10%;
+    height: 15%;
+}
+
+.hotspot-2 {
+    top: 50%;
+    left: 76%;
+    width: 7%;
+    height: 20%;
+}
+
+.hotspot-3 {
+    top: 13%;
+    left: 65%;
+    width: 15%;
+    height: 22%;
+}
+
+.dream-popup {
+    /* 팝업 전체 : 처음엔 숨김 */
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 200;
+    /* 상단바(100)보다 위 */
+    width: 100%;
+    height: 100vh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.dim {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    cursor: pointer;
+}
+
+.dream-card {
+    position: relative;
+    /* dim보다 위에 */
+    display: none;
+    width: 1500px;
+    height: 800px;
+    padding: 30px 40px;
+    background: #FBC02D;
+    border-radius: 30px;
+    color: #0B0E14;
+    animation: popIn 0.5s ease-out;
+}
+
+.dream-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.dream-title {
+    font-family: 'Fredoka One', sans-serif;
+    font-size: 40px;
+}
+
+.dream-head p {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+
+.close {
+    width: 50px;
+    cursor: pointer;
+}
+
+.close img {
+    width: 100%;
+    height: auto;
+}
+
+
+/* 장면 4개 : 2개씩 2줄 */
+.scene-grid {
+    display: flex;
+    flex-wrap: wrap;
+    /*넘치면 다음 줄로 */
+    justify-content: space-between;
+    gap: 50px 0;
+    margin-top: 50px;
+}
+
+.scene-grid img {
+    width: 48%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* #dream-1 첫 번째 꿈 라디오 선택되면 → 팝업 보이기/ ~같은 부모 안에서 뒤에 있는 형제 요소 선택 */
+#dream-1:checked~.dream-popup,
+#dream-2:checked~.dream-popup,
+#dream-3:checked~.dream-popup {
+    display: flex;
+}
+
+/* 누른 입구에 맞는 카드만 보이기 */
+#dream-1:checked~.dream-popup .card-1,
+#dream-2:checked~.dream-popup .card-2,
+#dream-3:checked~.dream-popup .card-3 {
+    display: block;
+}
+
+/* section5 */
+.ending {
+    position: relative;
+    /* 나비 위치의 기준 */
+    padding: 1920px 100px 160px;
+    text-align: center;
+    background: url(../img/ending-background.jpg) center / cover no-repeat;
+    overflow: hidden;
+}
+
+.ending .title {
+    font-size: 112px;
+}
+
+.btn-group {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 64px;
+}
+
+.butterfly {
+    position: absolute;
+    width: 120px;
+    animation: fly 8s ease-in-out infinite;
+}
+
+.butterfly-2 {
+    top: 500px;
+    right: 220px;
+    animation-delay: -4s;
+    /* 다른 지점에서 출발해서 엇갈려 보이게 */
+}
+
+
+
 @keyframes fadeUp {
     from {
         opacity: 0;
@@ -250,7 +439,6 @@ header {
 }
 
 
-
 /* 위아래로 통통 */
 @keyframes bounce {
     from {
@@ -259,5 +447,44 @@ header {
 
     to {
         transform: translateY(10px);
+    }
+}
+
+@keyframes popIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* 이리저리 날아다니기 */
+@keyframes fly {
+    0% {
+        transform: translateX(0) translateY(0) rotate(0deg);
+    }
+
+    20% {
+        transform: translateX(80px) translateY(-60px) rotate(10deg);
+    }
+
+    40% {
+        transform: translateX(160px) translateY(-20px) rotate(-5deg);
+    }
+
+    60% {
+        transform: translateX(90px) translateY(40px) rotate(-12deg);
+    }
+
+    80% {
+        transform: translateX(-30px) translateY(-30px) rotate(8deg);
+    }
+
+    100% {
+        transform: translateX(0) translateY(0) rotate(0deg);
     }
 }
