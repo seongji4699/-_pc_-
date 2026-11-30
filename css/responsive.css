@@ -1,0 +1,67 @@
+/*mobile*/
+@media (max-width: 767px) {
+
+    html,
+    body {
+        overflow-x: hidden;
+    }
+
+    /* --- 상단바 --- */
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 4rem;
+        /* 64px */
+        padding: 0 3%;
+    }
+
+    .logo img {
+        width: 20vw;
+        /* 화면 너비의 20% ≈ 75px */
+    }
+
+    .menu-btn {
+        display: flex;
+        width: 1.5rem;
+        /* 약 22px */
+        margin-left: auto;
+        cursor: pointer;
+        z-index: 101;
+
+    }
+
+    /* --- 전체 --- */
+    body {
+        overflow-x: hidden;
+        /* 가로로 넘치는 부분 숨기기 */
+    }
+
+    .menu-btn img {
+        width: 100%;
+    }
+
+    .gnb {
+        position: absolute;
+        top: 3rem;
+        right: 5%;
+        display: none;
+        flex-direction: column;
+        gap: 0.6rem;
+        padding: 0.6rem 0.9rem;
+        background: #FBEFD4;
+        text-align: center;
+    }
+
+    .gnb a {
+        font-size: 0.75rem;
+        /* 12px */
+        color: #0B0E14;
+    }
+
+    /* [수업 외] 햄버거 누르면 메뉴 보이기 */
+    #menu:checked~.gnb {
+        display: flex;
+    }
+
+}

@@ -1,4 +1,4 @@
-header {
+.header {
     position: fixed;
     /* 스크롤해도 맨 위에 고정 */
     top: 0;
@@ -32,6 +32,10 @@ header {
 
 .gnb a:hover {
     color: #F9BF2D;
+}
+
+.menu-btn {
+    display: none;
 }
 
 .intro {
