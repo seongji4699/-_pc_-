@@ -43,19 +43,21 @@
 
     .gnb {
         position: absolute;
-        top: 3rem;
+        top: 2.75rem;
         right: 5%;
         display: none;
         flex-direction: column;
-        gap: 0.6rem;
-        padding: 0.6rem 0.9rem;
+        gap: 0.25rem;
+        padding: 0.25rem 0;
         background: #FBEFD4;
         text-align: center;
+        align-items: center;
+        width: 3.75rem;
     }
 
     .gnb a {
-        font-size: 0.75rem;
-        /* 12px */
+        font-size: 0.5rem;
+        line-height: 1rem;
         color: #0B0E14;
     }
 
@@ -64,4 +66,52 @@
         display: flex;
     }
 
+    /*intro*/
+    .intro {
+        height: 222vw;
+        padding: 16rem 1rem 0;
+        text-align: center;
+    }
+
+    .intro-jp {
+        position: static;
+        /* PC의 absolute 해제 */
+        text-align: right;
+        font-size: 1rem;
+        margin-bottom: -0.75rem;
+    }
+
+    .intro-title img {
+        width: 100%;
+    }
+
+    .intro-text {
+        margin-top: 0.5rem;
+    }
+
+    .intro-text h3 {
+        font-size: 1.25rem;
+    }
+
+    .intro-text p {
+        margin-top: 0.25rem;
+        font-size: 0.75rem;
+    }
+
+    .scroll {
+        position: static;
+        width: 1.5rem;
+        margin: 0.8rem auto 0;
+    }
+
+    .scroll img {
+        width: 100%;
+    }
+
+    .girl {
+        left: 15%;
+        right: auto;
+        bottom: 0;
+        width: 80%;
+    }
 }
