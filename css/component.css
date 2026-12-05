@@ -99,37 +99,6 @@
 }
 
 /*section4*/
-/* 투명 클릭 박스 */
-.hotspot {
-    position: absolute;
-    border-radius: 12px;
-    cursor: pointer;
-    /* [수업 외] 마우스를 올리면 손가락 모양 */
-    transition: background 0.3s ease;
-    /* 위치 잡을 때만 주석 풀기 : 빨간 상자로 보임 */
-    /* background: rgba(255, 0, 0, 0.3); */
-}
-
-.hotspot-1 {
-    top: 18%;
-    left: 50%;
-    width: 10%;
-    height: 15%;
-}
-
-.hotspot-2 {
-    top: 50%;
-    left: 76.5%;
-    width: 7%;
-    height: 20%;
-}
-
-.hotspot-3 {
-    top: 12%;
-    left: 66%;
-    width: 15%;
-    height: 22%;
-}
 
 /* 점 : 박스 가운데 */
 .dot {
