@@ -66,7 +66,7 @@
                 <h3 class="subtitle">꿈이 현실을 침범하기 시작했다.</h3>
                 <p class="text">
                     꿈을 들여다보는 장치 'DC MINI'.<br>
-                    누군가의 손에 들어간 장치는 서로 다른 꿈을 뒤섞고, 익숙한 현실마저 흔들기 시작한다.
+                    서로의 꿈이 뒤섞이고 현실마저 흔들기 시작한다.
                 </p>
                 <label for="parade" class="btn">
                     <!--for이랑 input의 id를 같은 이름아면 서로 연결-->
@@ -82,16 +82,13 @@
             <div class="character-text">
                 <h2 class="title">Characters</h2>
                 <h3 class="subtitle">꿈과 현실을 오가며 이야기를 이끄는 사람들.</h3>
-                <h4 class="text">Click the card</h4>
             </div>
 
             <!-- 카드 전체 -->
             <div class="card-list">
 
                 <!-- 첫 번째 카드 -->
-                <label class="card">
-                    <input type="checkbox" class="hidden">
-
+                <div class="card">
                     <div class="card-inner">
 
                         <!-- 현실 -->
@@ -111,10 +108,9 @@
                         </div>
 
                     </div>
-                </label>
+                </div>
                 <!-- 두 번째 카드 -->
-                <label class="card">
-                    <input type="checkbox" class="hidden">
+                <div class="card">
 
                     <div class="card-inner">
 
@@ -135,10 +131,9 @@
                         </div>
 
                     </div>
-                </label>
+                </div>
                 <!-- 세 번째 카드 -->
-                <label class="card">
-                    <input type="checkbox" class="hidden">
+                <div class="card">
 
                     <div class="card-inner">
 
@@ -159,11 +154,9 @@
                         </div>
 
                     </div>
-                </label>
+                </div>
                 <!-- 네 번째 카드 -->
-                <label class="card">
-                    <input type="checkbox" class="hidden">
-
+                <div class="card">
                     <div class="card-inner">
 
                         <!-- 현실 -->
@@ -183,10 +176,10 @@
                         </div>
 
                     </div>
-                </label>
+                </div>
                 <!-- 다섯 번째 카드 -->
-                <label class="card">
-                    <input type="checkbox" class="hidden">
+                <div class="card">
+
 
                     <div class="card-inner">
 
@@ -207,7 +200,7 @@
                         </div>
 
                     </div>
-                </label>
+                </div>
 
             </div>
         </section>
@@ -224,17 +217,27 @@
             <div class="dreams-text">
                 <h2 class="title">Enter Their Dreams</h2>
                 <h3 class="subtitle">익숙한 공간에 숨겨진 세 개의 입구.</h3>
-                <p class="text">물건을 클릭해 그 너머의 꿈을 확인하세요.</p>
             </div>
             <!-- 방 이미지 -->
             <div class="room">
                 <img class="room-img" src="img/room.png" alt="방">
+                <div class="room-gradient"></div>
 
                 <!-- 투명 클릭 박스 -->
-                <label for="dream-1" class="hotspot hotspot-1"></label>
-                <label for="dream-2" class="hotspot hotspot-2"></label>
-                <label for="dream-3" class="hotspot hotspot-3"></label>
+                <label for="dream-1" class="hotspot hotspot-1">
+                    <span class="dot"></span>
+                    <span class="hotspot-name">The Laptop</span>
+                </label>
+                <label for="dream-2" class="hotspot hotspot-2">
+                    <span class="dot"></span>
+                    <span class="hotspot-name">The Doll</span>
+                </label>
+                <label for="dream-3" class="hotspot hotspot-3">
+                    <span class="dot"></span>
+                    <span class="hotspot-name">The Television</span>
+                </label>
             </div>
+
 
             <!-- 팝업 -->
             <div class="dream-popup">
@@ -299,8 +302,20 @@
             </div>
 
         </section>
+
         <!--section5-->
+
         <section class="ending">
+            <!-- 숨은 문장 -->
+            <div class="secret">
+                <p>당신이 깨어 있다고 믿는 지금도</p>
+                <p>누군가는 당신의 꿈을 걷고 있다.</p>
+            </div>
+
+            <!-- 빛 : 나비와 같이 움직이는 어둠 덮개 -->
+            <div class="glow glow-1"></div>
+            <div class="glow glow-2"></div>
+
             <!-- 나비 -->
             <img class="butterfly butterfly-1" src="img/butterfly-1.png" alt="나비">
             <img class="butterfly butterfly-2" src="img/butterfly-2.png" alt="나비">

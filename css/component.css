@@ -19,16 +19,6 @@
     transform: translateY(-5px);
 }
 
-.parade-img {
-    position: absolute;
-    /*질문: 정중앙이 아닌데 left랑 transform도 해봤는데 정중앙이 아니에야*/
-    bottom: 0;
-    width: 2000px;
-    z-index: 2;
-    transform: scale(0);
-    transform-origin: center;
-    transition: transform 3s ease-in;
-}
 
 /*section3*/
 .card-list {
@@ -55,9 +45,8 @@
 
 }
 
-.card input:checked+.card-inner {
+.card:hover .card-inner {
     transform: rotateY(180deg);
-    /* 체크되면 y축 기준으로 180도 회전 */
 }
 
 .card-front,
@@ -110,6 +99,71 @@
 }
 
 /*section4*/
+/* 투명 클릭 박스 */
+.hotspot {
+    position: absolute;
+    border-radius: 12px;
+    cursor: pointer;
+    /* [수업 외] 마우스를 올리면 손가락 모양 */
+    transition: background 0.3s ease;
+    /* 위치 잡을 때만 주석 풀기 : 빨간 상자로 보임 */
+    /* background: rgba(255, 0, 0, 0.3); */
+}
+
+.hotspot-1 {
+    top: 18%;
+    left: 50%;
+    width: 10%;
+    height: 15%;
+}
+
+.hotspot-2 {
+    top: 50%;
+    left: 76.5%;
+    width: 7%;
+    height: 20%;
+}
+
+.hotspot-3 {
+    top: 12%;
+    left: 66%;
+    width: 15%;
+    height: 22%;
+}
+
+/* 점 : 박스 가운데 */
+.dot {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 24px;
+    height: 24px;
+    margin: -12px 0 0 -12px;
+    /* 크기의 절반만큼 → 정확히 가운데 */
+    border-radius: 50%;
+    background: #FBC02D;
+    animation: dotPulse 1.5s ease-in-out infinite;
+}
+
+/* 이름 : 점 아래, 처음엔 숨김 */
+.hotspot-name {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    margin-top: 24px;
+    text-align: center;
+    font-size: 20px;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+}
+
+/* 마우스 올리면 → 이름이 올라오며 나타남 */
+.hotspot:hover .hotspot-name {
+    opacity: 1;
+    transform: translateY(0);
+}
 
 .dream-popup {
     /* 팝업 전체 : 처음엔 숨김 */
@@ -205,4 +259,19 @@
 #dream-2:checked~.dream-popup .card-2,
 #dream-3:checked~.dream-popup .card-3 {
     display: block;
+}
+
+/* 커졌다 작아졌다 + 흐려졌다 진해졌다 */
+@keyframes dotPulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: 0.8;
+    }
+
+    50% {
+        transform: scale(1.4);
+        opacity: 0.6;
+    }
 }
