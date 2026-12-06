@@ -61,12 +61,11 @@
         color: #0B0E14;
     }
 
-    /* [수업 외] 햄버거 누르면 메뉴 보이기 */
     #menu:checked~.gnb {
         display: flex;
     }
 
-    /*intro*/
+    /*-----------------------------------------intro--------------------------------------*/
     .intro {
         height: 222vw;
         padding: 16rem 1rem 0;
@@ -87,9 +86,12 @@
 
 
     .scroll {
-        position: static;
+        position: absolute;
+        left: 50%;
+        bottom: 1.5rem;
+        z-index: 2;
         width: 1.5rem;
-        margin: 0.8rem auto 0;
+        margin: 0 0 0 -0.75rem;
     }
 
     .scroll img {
@@ -103,26 +105,30 @@
         width: 80%;
     }
 
-    /* section2*/
+    /*---------------------------------- section2----------------------------------*/
     .parade {
         display: flex;
         height: 223vw;
         justify-content: flex-start;
         /* PC의 세로 가운데 → 위에서부터 */
-        padding: 20vw 1rem 4rem;
+        padding: 20vw 1rem 20rem;
+        background-position: 47% center;
     }
 
     /* 글자 묶음을 섹션 높이만큼 늘려서 버튼을 맨 아래로 */
 
-
-    .parade-text .text {
-        margin-bottom: 0;
-        /* PC의 64px 간격 해제 */
+    .parade-text {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
     }
+
+
 
     .parade .btn {
         margin-top: auto;
-        /* 남은 공간을 위에 다 채워서 → 맨 아래로 */
+
     }
 
     /* 퍼레이드 이미지 : 화면보다 조금 크게, 가운데 */
@@ -131,6 +137,239 @@
         left: -42.5%;
         margin-left: 0;
         bottom: 46vw;
+    }
+
+    /*---------------------------------- section3----------------------------------*/
+    .character {
+        height: auto;
+        /* PC의 고정 높이 1020px 해제 */
+        padding: 3rem 1rem 4rem;
+        /* 좌우 16px */
+    }
+
+    .character-text {
+        margin-bottom: 2.5rem;
+        text-align: left;
+        /* 왼쪽 정렬 */
+    }
+
+    /* 카드 : 세로로 쌓기 */
+    .card-list {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .card {
+        flex: none;
+        /* PC의 flex: 1 해제 */
+        height: 6.25rem;
+
+    }
+
+    .card-front,
+    .card-back {
+        height: 100%;
+        /* PC의 490px 해제 */
+        padding: 0.5rem 0.5rem;
+        /* 왼쪽 104px = 이미지 자리 */
+    }
+
+    .card .num {
+        display: none;
+        /* 번호 숨기기 */
+    }
+
+    /* 이미지 : 카드 왼쪽 정사각형 */
+    .card img {
+        position: absolute;
+        width: 5rem;
+        height: 5.25rem;
+        margin: 0;
+        /* PC의 margin 해제 */
+        border-radius: 0.25rem;
+    }
+
+    .card strong {
+        margin: 0 0 0 5.5rem;
+        font-size: 1.25rem;
+        /* 20px */
+    }
+
+    .card p {
+        font-size: 0.75rem;
+        line-height: 1.4;
+        margin: 0.25rem 0 0 5.5rem;
+    }
+
+    /*------------------------------------ section4----------------------------------*/
+
+    .dreams-text {
+        padding: 3rem 1rem 1.5rem;
+    }
+
+    /* PC에서 .dreams-text .title(클래스 2개)로 130px을 줬기 때문에 같은 선택자로 덮어쓰기 */
+    .dreams-text .title {
+        font-size: 2.25rem;
+        /* 36px */
+    }
+
+    .dreams-text .subtitle {
+        font-size: 1rem;
+        /* 16px */
+    }
+
+    /* 방 : 세로로 길게 잘라서 보여 주기 */
+    .room {
+        height: 140vw;
+        /* 360px 화면 ≈ 504px */
+    }
+
+    .room-img {
+        height: 100%;
+        object-fit: cover;
+        /* 비율 유지하며 꽉 채우고 넘친 부분은 자르기 */
+        object-position: 75% center;
+        /* 오른쪽(책상) 쪽을 보여 주기 */
+    }
+
+    /* 클릭 박스 위치 : 모바일용으로 다시 (아래 '위치 잡는 법' 참고) */
+    .hotspot-1 {
+        top: 20%;
+        left: 14%;
+        width: 18%;
+        height: 12%;
+    }
+
+    .hotspot-2 {
+        top: 50%;
+        left: 80%;
+        width: 16%;
+        height: 18%;
+    }
+
+    .hotspot-3 {
+        top: 17%;
+        left: 60%;
+        width: 24%;
+        height: 14%;
+    }
+
+
+    .dot {
+        width: 1rem;
+        height: 1rem;
+        margin: -0.5rem 0 0 -0.5rem;
+        /* 크기의 절반 */
+    }
+
+    .hotspot-name {
+        margin-top: 0.75rem;
+        font-size: 0.75rem;
+    }
+
+    /* 팝업 카드 : 화면 너비에 맞춤 */
+    .dream-card {
+        width: 20.5rem;
+        /* 328 ÷ 360 */
+        height: auto;
+        padding: 1rem;
+        border-radius: 1rem;
+    }
+
+    .dream-title {
+        font-size: 1.25rem;
+    }
+
+    .dream-head p {
+        font-size: 0.75rem;
+    }
+
+    .close {
+        width: 1.5rem;
+    }
+
+    /* 장면 4장 : 세로 한 줄로 */
+    .scene-grid {
+        flex-direction: column;
+        gap: 0.5rem;
+        margin-top: 0.75rem;
+    }
+
+    .scene-grid img {
+        width: 18rem;
+        height: 8rem;
+        border-radius: 0.75rem;
+    }
+
+    /*------------------------------------ section5----------------------------------*/
+
+    .ending {
+        padding: 240vw 1rem 1.5rem;
+        /* 위 : 제목 시작 위치(약 860px) */
+    }
+
+    /* PC에서 .ending .title(클래스 2개)로 112px을 줬기 때문에 같은 선택자로 */
+    .ending .title {
+        font-size: 1.75rem;
+    }
+
+    .ending .subtitle {
+        font-size: 1rem;
+    }
+
+    .ending .text {
+        font-size: 0.875rem;
+    }
+
+    /* 숨은 문장 : 높이를 padding-top과 같게 */
+    .secret {
+        height: 240vw;
+        padding: 0 1rem;
+        font-size: 1.25rem;
+        /* 20px */
+    }
+
+    /* 빛 : 크기 줄이기 */
+    .glow {
+        width: 10rem;
+        /* 160px */
+        height: 10rem;
+        margin: -3.4375rem 0 0 -3.4375rem;
+        /* (160 − 50) ÷ 2 = 55px */
+    }
+
+    /* 나비 : 크기 줄이기 */
+    .butterfly {
+        width: 3.125rem;
+        /* 50px */
+        height: 3.125rem;
+    }
+
+    /* 1번 : 왼쪽 위에서 출발 */
+    .glow-1,
+    .butterfly-1 {
+        top: 120px;
+        left: 70px;
+        animation: fly1-m 12s ease-in-out infinite;
+    }
+
+    /* 2번 : 오른쪽 아래에서 출발 */
+    .glow-2,
+    .butterfly-2 {
+        top: 550px;
+        left: 250px;
+        animation: fly2-m 15s ease-in-out infinite;
+    }
+
+    /* 버튼 : 나란히 양 끝 */
+    .btn-group {
+        justify-content: space-between;
+        gap: 1.5rem;
+        margin-top: 1.5rem;
+    }
+
+    btn-group .btn {
+        width: 9.5rem;
     }
 
     /* --- 공통 타이포 --- */
@@ -147,19 +386,64 @@
         font-size: 0.75rem;
     }
 
-    /* --- 공통 버튼 --- */
+    /* 공통 버튼*/
     .btn {
-        width: auto;
-        /* ★추가 : PC 380px 해제 → 글자만큼 */
-        height: auto;
-        /* ★추가 : PC 100px 해제 */
-        gap: 0.5rem;
-        padding: 0.75rem 1rem;
-        font-size: 0.875rem;
-        border-radius: 0.375rem;
+        width: 9.5rem;
+        height: 2.5rem;
+        justify-content: space-between;
+        margin: 0;
+        padding: 0.75rem 0.75rem;
+        font-size: 0.75rem;
+        border-radius: 0.75rem;
     }
 
     .btn img {
         width: 1rem;
+    }
+}
+
+/* 1번 : 왼쪽 위 → 문장 윗줄을 지나 오른쪽으로 */
+@keyframes fly1-m {
+    0% {
+        transform: translateX(0) translateY(0) rotate(0deg);
+    }
+
+    25% {
+        transform: translateX(180px) translateY(200px) rotate(10deg);
+    }
+
+    50% {
+        transform: translateX(220px) translateY(280px) rotate(-8deg);
+    }
+
+    75% {
+        transform: translateX(60px) translateY(260px) rotate(6deg);
+    }
+
+    100% {
+        transform: translateX(0) translateY(0) rotate(0deg);
+    }
+}
+
+/* 2번 : 오른쪽 아래 → 문장 아랫줄을 지나 왼쪽으로 */
+@keyframes fly2-m {
+    0% {
+        transform: translateX(0) translateY(0) rotate(0deg);
+    }
+
+    25% {
+        transform: translateX(-150px) translateY(-80px) rotate(-10deg);
+    }
+
+    50% {
+        transform: translateX(-220px) translateY(-140px) rotate(8deg);
+    }
+
+    75% {
+        transform: translateX(-80px) translateY(-120px) rotate(-6deg);
+    }
+
+    100% {
+        transform: translateX(0) translateY(0) rotate(0deg);
     }
 }
