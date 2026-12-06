@@ -159,16 +159,17 @@
 
 .dream-card {
     position: relative;
-    /* dim보다 위에 */
     display: none;
-    width: 90%;
-    height: auto;
-    padding: 50px 50px;
+    width: 78vw;
+    max-width: 135vh;
+    aspect-ratio: 3 / 2;
+    padding: 4vh;
     background: #FBC02D;
     border-radius: 30px;
     color: #0B0E14;
     animation: popIn 0.5s ease-out;
 }
+
 
 .dream-head {
     display: flex;
@@ -202,15 +203,15 @@
 .scene-grid {
     display: flex;
     flex-wrap: wrap;
-    /*넘치면 다음 줄로 */
     justify-content: space-between;
-    gap: 50px 0;
-    margin-top: 20px;
+    gap: 4vh 0;
+    margin-top: 1.5vh;
 }
 
 .scene-grid img {
     width: 48%;
-    height: auto;
+    aspect-ratio: 1.84 / 1;
+    object-fit: cover;
     border-radius: 30px;
 }
 
