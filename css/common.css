@@ -3,6 +3,8 @@ body {
     font-weight: 400;
     background: #0B0E14;
     color: #EBD8AF;
+    word-break: keep-all;
+    overflow-wrap: break-word;
 }
 
 html {
