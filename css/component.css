@@ -162,8 +162,8 @@
     position: relative;
     /* dim보다 위에 */
     display: none;
-    width: 1500px;
-    height: 1000px;
+    width: 90%;
+    height: auto;
     padding: 50px 50px;
     background: #FBC02D;
     border-radius: 30px;
@@ -210,8 +210,8 @@
 }
 
 .scene-grid img {
-    width: 675px;
-    height: 367px;
+    width: 48%;
+    height: auto;
     border-radius: 30px;
 }
 

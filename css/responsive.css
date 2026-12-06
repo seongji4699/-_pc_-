@@ -192,7 +192,7 @@
     .glow-2,
     .butterfly-2 {
         top: 750px;
-        left: 600px;
+        left: 75%;
         animation: fly2-t 16s ease-in-out infinite;
     }
 
