@@ -274,11 +274,6 @@
     animation: fly2 18s ease-in-out infinite;
 }
 
-.ending .title,
-.ending .text,
-.btn-group {
-    position: relative;
-}
 
 .btn-group {
     display: flex;

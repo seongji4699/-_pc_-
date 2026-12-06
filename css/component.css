@@ -30,7 +30,6 @@
     display: block;
     flex: 1;
     height: 490px;
-    cursor: pointer;
     perspective: 1500px;
     /* 원근감,입체적으로 보이게 하는 설정 */
 }

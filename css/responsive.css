@@ -138,6 +138,7 @@
 
     .dream-card {
         width: 90%;
+        max-width: 92%;
         height: auto;
         padding: 1.5rem 2rem;
     }
@@ -202,50 +203,7 @@
         gap: 0;
     }
 
-    /* 태블릿 나비 경로 */
-    @keyframes fly1-t {
-        0% {
-            transform: translateX(0) translateY(0) rotate(0deg);
-        }
 
-        25% {
-            transform: translateX(300px) translateY(100px) rotate(10deg);
-        }
-
-        50% {
-            transform: translateX(550px) translateY(40px) rotate(-8deg);
-        }
-
-        75% {
-            transform: translateX(300px) translateY(160px) rotate(6deg);
-        }
-
-        100% {
-            transform: translateX(0) translateY(0) rotate(0deg);
-        }
-    }
-
-    @keyframes fly2-t {
-        0% {
-            transform: translateX(0) translateY(0) rotate(0deg);
-        }
-
-        25% {
-            transform: translateX(-250px) translateY(-120px) rotate(-10deg);
-        }
-
-        50% {
-            transform: translateX(-550px) translateY(-60px) rotate(8deg);
-        }
-
-        75% {
-            transform: translateX(-300px) translateY(-180px) rotate(-6deg);
-        }
-
-        100% {
-            transform: translateX(0) translateY(0) rotate(0deg);
-        }
-    }
 }
 
 
@@ -259,16 +217,8 @@
 /*mobile*/
 @media (max-width: 767px) {
 
-    html,
-    body {
-        overflow-x: hidden;
-    }
-
     /* --- 상단바 --- */
     .header {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
         height: 4rem;
         /* 64px */
         padding: 0 3%;
@@ -338,7 +288,7 @@
 
 
     .scroll {
-        position: absolute;
+
         left: 50%;
         bottom: 1.5rem;
         z-index: 2;
@@ -353,13 +303,13 @@
     .girl {
         left: 15%;
         right: auto;
-        bottom: 0;
+
         width: 80%;
     }
 
     /*---------------------------------- section2----------------------------------*/
     .parade {
-        display: flex;
+
         height: 223vw;
         justify-content: flex-start;
         /* PC의 세로 가운데 → 위에서부터 */
@@ -378,16 +328,13 @@
 
 
 
-    .parade .btn {
-        margin-top: 0;
 
-    }
 
     /* 퍼레이드 이미지 : 화면보다 조금 크게, 가운데 */
     .parade-img {
         width: 185%;
         left: -42.5%;
-        margin-left: 0;
+
         bottom: 46vw;
     }
 
@@ -471,7 +418,7 @@
 
     /* 방 : 모바일 전용 세로 이미지를 그대로 보여 주기 */
     .room {
-        height: auto;
+
         aspect-ratio: 360 / 536;
         /* 이미지 비율과 똑같이 → 잘림·확대 없음 */
     }
@@ -482,6 +429,11 @@
         object-fit: cover;
         object-position: center;
         /* 비율이 같아서 실제로는 잘리는 부분 없음 */
+    }
+
+    .room picture {
+        display: block;
+        height: 100%;
     }
 
     /* 클릭 박스 위치 : 새 이미지 기준 */
@@ -570,10 +522,6 @@
         font-size: 1rem;
     }
 
-    .ending .text {
-        font-size: 0.875rem;
-    }
-
     /* 숨은 문장 : 높이를 padding-top과 같게 */
     .secret {
         height: 240vw;
@@ -616,10 +564,10 @@
 
     /* 버튼 : 나란히 양 끝 */
     .btn-group {
-        justify-content: space-between;
+
         gap: 1.5rem;
         margin-top: 1.5rem;
-        width: 20.5rem;
+        width: 100%;
     }
 
     .btn-group .btn {
@@ -677,7 +625,7 @@
     .btn {
         width: 9.5rem;
         height: 2.5rem;
-        justify-content: space-between;
+
         margin: 0;
         padding: 0.75rem 0.75rem;
         font-size: 0.75rem;
