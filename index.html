@@ -228,7 +228,10 @@
             </div>
             <!-- 방 이미지 -->
             <div class="room">
-                <img class="room-img" src="img/room.png" alt="방">
+                <picture>
+                    <source media="(max-width: 767px)" srcset="img/room-mobile.png">
+                    <img src="img/room.png" alt="방">
+                </picture>
                 <div class="room-gradient"></div>
 
                 <!-- 투명 클릭 박스 -->
