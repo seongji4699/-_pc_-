@@ -59,7 +59,6 @@
     border-radius: 10px;
     color: #0B0E14;
     backface-visibility: hidden;
-    /* [수업 외] */
 }
 
 .card-front {
@@ -215,7 +214,7 @@
     border-radius: 30px;
 }
 
-/* #dream-1 첫 번째 꿈 라디오 선택되면 → 팝업 보이기/ ~같은 부모 안에서 뒤에 있는 형제 요소 선택 */
+/* #dream-1 첫 번째 꿈 라디오 선택되면 → 팝업 보이기*/
 #dream-1:checked~.dream-popup,
 #dream-2:checked~.dream-popup,
 #dream-3:checked~.dream-popup {
