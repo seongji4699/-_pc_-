@@ -58,10 +58,10 @@
 
     /* --- 공통 버튼 --- */
     .btn {
-        width: 9.5rem;
-        height: 2.5rem;
-        font-size: 0.75rem;
-        border-radius: 0.75rem;
+        width: 18rem;
+        height: 4.5rem;
+        font-size: 1.25rem;
+        border-radius: 1.25rem;
     }
 
 
@@ -185,15 +185,13 @@
     .glow-1,
     .butterfly-1 {
         top: 400px;
-        left: 100px;
-        animation: fly1-t 13s ease-in-out infinite;
+
+
     }
 
     .glow-2,
     .butterfly-2 {
         top: 750px;
-        left: 75%;
-        animation: fly2-t 16s ease-in-out infinite;
     }
 
     .btn-group .btn {
@@ -289,12 +287,6 @@
         cursor: pointer;
         z-index: 101;
 
-    }
-
-    /* --- 전체 --- */
-    body {
-        overflow-x: hidden;
-        /* 가로로 넘치는 부분 숨기기 */
     }
 
     .menu-btn img {
@@ -610,7 +602,7 @@
     .glow-1,
     .butterfly-1 {
         top: 120px;
-        left: 70px;
+        left: 19%;
         animation: fly1-m 12s ease-in-out infinite;
     }
 
@@ -618,7 +610,7 @@
     .glow-2,
     .butterfly-2 {
         top: 550px;
-        left: 250px;
+        left: 69%;
         animation: fly2-m 15s ease-in-out infinite;
     }
 
@@ -704,15 +696,15 @@
     }
 
     25% {
-        transform: translateX(180px) translateY(200px) rotate(10deg);
+        transform: translateX(50vw) translateY(200px) rotate(10deg);
     }
 
     50% {
-        transform: translateX(220px) translateY(280px) rotate(-8deg);
+        transform: translateX(61vw) translateY(280px) rotate(-8deg);
     }
 
     75% {
-        transform: translateX(60px) translateY(260px) rotate(6deg);
+        transform: translateX(17vw) translateY(260px) rotate(6deg);
     }
 
     100% {
@@ -727,15 +719,15 @@
     }
 
     25% {
-        transform: translateX(-150px) translateY(-80px) rotate(-10deg);
+        transform: translateX(-42vw) translateY(-80px) rotate(-10deg);
     }
 
     50% {
-        transform: translateX(-220px) translateY(-140px) rotate(8deg);
+        transform: translateX(-61vw) translateY(-140px) rotate(8deg);
     }
 
     75% {
-        transform: translateX(-80px) translateY(-120px) rotate(-6deg);
+        transform: translateX(-22vw) translateY(-120px) rotate(-6deg);
     }
 
     100% {

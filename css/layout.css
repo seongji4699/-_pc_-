@@ -214,7 +214,7 @@
 }
 
 .ending .title {
-    font-size: 140px;
+    font-size: 100px;
 }
 
 .secret {
@@ -263,14 +263,14 @@
 .glow-1,
 .butterfly-1 {
     top: 650px;
-    left: 200px;
+    left: 10%;
     animation: fly1 14s ease-in-out infinite;
 }
 
 .glow-2,
 .butterfly-2 {
     top: 1150px;
-    left: 1550px;
+    left: 81%;
     animation: fly2 18s ease-in-out infinite;
 }
 
@@ -375,15 +375,15 @@
     }
 
     25% {
-        transform: translateX(500px) translateY(150px) rotate(10deg);
+        transform: translateX(26vw) translateY(150px) rotate(10deg);
     }
 
     50% {
-        transform: translateX(1100px) translateY(50px) rotate(-8deg);
+        transform: translateX(57vw) translateY(50px) rotate(-8deg);
     }
 
     75% {
-        transform: translateX(600px) translateY(250px) rotate(6deg);
+        transform: translateX(31vw) translateY(250px) rotate(6deg);
     }
 
     100% {
@@ -397,15 +397,15 @@
     }
 
     25% {
-        transform: translateX(-450px) translateY(-200px) rotate(-10deg);
+        transform: translateX(-23vw) translateY(-200px) rotate(-10deg);
     }
 
     50% {
-        transform: translateX(-1150px) translateY(-100px) rotate(8deg);
+        transform: translateX(-60vw) translateY(-100px) rotate(8deg);
     }
 
     75% {
-        transform: translateX(-600px) translateY(-300px) rotate(-6deg);
+        transform: translateX(-31vw) translateY(-300px) rotate(-6deg);
     }
 
     100% {
