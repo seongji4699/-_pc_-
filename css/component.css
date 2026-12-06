@@ -163,8 +163,8 @@
     /* dim보다 위에 */
     display: none;
     width: 1500px;
-    height: 800px;
-    padding: 30px 40px;
+    height: 1000px;
+    padding: 50px 50px;
     background: #FBC02D;
     border-radius: 30px;
     color: #0B0E14;
@@ -179,11 +179,11 @@
 
 .dream-title {
     font-family: 'Fredoka One', sans-serif;
-    font-size: 40px;
+    font-size: 48px;
 }
 
 .dream-head p {
-    font-size: 18px;
+    font-size: 24px;
     font-weight: 700;
 }
 
@@ -206,14 +206,13 @@
     /*넘치면 다음 줄로 */
     justify-content: space-between;
     gap: 50px 0;
-    margin-top: 50px;
+    margin-top: 20px;
 }
 
 .scene-grid img {
-    width: 48%;
-    height: 260px;
-    object-fit: cover;
-    border-radius: 12px;
+    width: 675px;
+    height: 367px;
+    border-radius: 30px;
 }
 
 /* #dream-1 첫 번째 꿈 라디오 선택되면 → 팝업 보이기/ ~같은 부모 안에서 뒤에 있는 형제 요소 선택 */

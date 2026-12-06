@@ -1,3 +1,231 @@
+/*tablet*/
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    html,
+    body {
+        overflow-x: hidden;
+    }
+
+    /* --- 공통 타이포 --- */
+    .title {
+        font-size: 6rem;
+    }
+
+    /* 150 → 96px */
+    .subtitle {
+        font-size: 1.75rem;
+    }
+
+    /* 36 → 28px */
+    .text {
+        font-size: 1.125rem;
+    }
+
+    /* 20 → 18px */
+
+    /* --- 공통 버튼 --- */
+    .btn {
+        width: 18rem;
+        /* 380 → 288px */
+        height: 4.5rem;
+        /* 100 → 72px */
+        font-size: 1.5rem;
+        border-radius: 1.25rem;
+    }
+
+    /*--------------------------------- intro ---------------------------------*/
+    .intro {
+        height: 50rem;
+        /* 800px */
+        padding: 10rem 2.5rem 0;
+    }
+
+    .intro-jp {
+        top: 6rem;
+        right: 2.5rem;
+        font-size: 3.5rem;
+    }
+
+    .girl {
+        right: 2.5rem;
+        width: 45%;
+        /* 655px 고정 → 화면 비율로 */
+    }
+
+    /*--------------------------------- section2 ---------------------------------*/
+    .parade {
+        height: 62.5rem;
+        /* 1400 → 1000px */
+    }
+
+    .parade-text .text {
+        margin-bottom: 3.75rem;
+    }
+
+    /*--------------------------------- section3 ---------------------------------*/
+    .character {
+        height: auto;
+        padding: 5rem 2.5rem;
+    }
+
+    /* 카드 : 한 줄에 3장, 남은 2장은 가운데 */
+    .card-list {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .card {
+        flex: none;
+        width: 30%;
+        height: 25rem;
+        /* 400px */
+    }
+
+    .card-front,
+    .card-back {
+        height: 100%;
+    }
+
+    .card img {
+        height: 13rem;
+    }
+
+    .card strong {
+        font-size: 1.25rem;
+    }
+
+    .card p {
+        font-size: 0.875rem;
+    }
+
+    /*--------------------------------- section4 ---------------------------------*/
+    .dreams-text .title {
+        font-size: 5.5rem;
+        /* 130 → 88px */
+    }
+
+    .dream-card {
+        width: 90%;
+        height: auto;
+        padding: 1.5rem 2rem;
+    }
+
+    .scene-grid {
+        gap: 1.5rem 0;
+        margin-top: 1.5rem;
+    }
+
+    .scene-grid img {
+        height: 11rem;
+    }
+
+    /*--------------------------------- section5 ---------------------------------*/
+    .ending {
+        padding: 75rem 2.5rem 7.5rem;
+        /* 위 1920 → 1200px */
+    }
+
+    .ending .title {
+        font-size: 4.5rem;
+        /* 112 → 72px */
+    }
+
+    .secret {
+        height: 75rem;
+        /* padding-top과 같게 */
+        font-size: 3rem;
+    }
+
+    .glow {
+        width: 18.75rem;
+        /* 300px */
+        height: 18.75rem;
+        margin: -6.25rem 0 0 -6.25rem;
+        /* (300 − 100) ÷ 2 = 100px */
+    }
+
+    .butterfly {
+        width: 6.25rem;
+        /* 100px */
+        height: 6.25rem;
+    }
+
+    .glow-1,
+    .butterfly-1 {
+        top: 400px;
+        left: 100px;
+        animation: fly1-t 13s ease-in-out infinite;
+    }
+
+    .glow-2,
+    .butterfly-2 {
+        top: 750px;
+        left: 600px;
+        animation: fly2-t 16s ease-in-out infinite;
+    }
+
+    .btn-group .btn {
+        width: 48%;
+    }
+
+    .btn-group {
+        gap: 0;
+    }
+
+    /* 태블릿 나비 경로 */
+    @keyframes fly1-t {
+        0% {
+            transform: translateX(0) translateY(0) rotate(0deg);
+        }
+
+        25% {
+            transform: translateX(300px) translateY(100px) rotate(10deg);
+        }
+
+        50% {
+            transform: translateX(550px) translateY(40px) rotate(-8deg);
+        }
+
+        75% {
+            transform: translateX(300px) translateY(160px) rotate(6deg);
+        }
+
+        100% {
+            transform: translateX(0) translateY(0) rotate(0deg);
+        }
+    }
+
+    @keyframes fly2-t {
+        0% {
+            transform: translateX(0) translateY(0) rotate(0deg);
+        }
+
+        25% {
+            transform: translateX(-250px) translateY(-120px) rotate(-10deg);
+        }
+
+        50% {
+            transform: translateX(-550px) translateY(-60px) rotate(8deg);
+        }
+
+        75% {
+            transform: translateX(-300px) translateY(-180px) rotate(-6deg);
+        }
+
+        100% {
+            transform: translateX(0) translateY(0) rotate(0deg);
+        }
+    }
+}
+
+
+
+
+
+
+
+
+
 /*mobile*/
 @media (max-width: 767px) {
 
@@ -67,8 +295,8 @@
 
     /*-----------------------------------------intro--------------------------------------*/
     .intro {
-        height: 222vw;
-        padding: 16rem 1rem 0;
+        height: 200vw;
+        padding: 10.25rem 1rem 0;
         text-align: center;
     }
 
@@ -368,8 +596,41 @@
         margin-top: 1.5rem;
     }
 
-    btn-group .btn {
+    .btn-group .btn {
         width: 9.5rem;
+    }
+
+    /* ---------------------------------------- footer ------------------------------------ */
+
+    .footer {
+        padding: 0.5rem 1rem 0.5rem;
+        /* 좌우 16px */
+    }
+
+    /* PC에서 .footer-logo img로 썼기 때문에 같은 선택자로 */
+    .footer-logo img {
+        width: 9.5rem;
+        /* 152px */
+    }
+
+    .footer-jp {
+        margin-top: 0.25rem;
+        font-size: 0.5rem;
+    }
+
+    .footer-director {
+        margin-top: 0.125rem;
+        font-size: 0.5rem;
+    }
+
+    .footer-title {
+        margin-top: 0.75rem;
+        font-size: 0.5rem;
+    }
+
+    .footer-credit {
+        margin-top: 0.5rem;
+        font-size: 0.5rem;
     }
 
     /* --- 공통 타이포 --- */
